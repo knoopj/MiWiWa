@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>MiWiWa – Entwurf B, Von Nacht zu Tag</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="c28af7a2-d8c2-47f7-9f39-6cf202ee5da4" data-page="NachtTag.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#463763}a:hover{color:#2f2645}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid #f5d1ae;outline-offset:3px}
+.hell :focus-visible{outline-color:#463763}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+.auf{display:none}details[open] .auf{display:inline}details[open] .zu{display:none}
+details[open] .kopf{fill:#f5d1ae}
+.schwing{animation:schwingen 6s ease-in-out infinite}
+.funkel{animation:funkeln 4s ease-in-out infinite}
+.sonne{animation:steigen 7s ease-in-out infinite}
+.strahl{transform-origin:200px 200px;animation:drehen 60s linear infinite}
+.rollt{offset-path:path("M-30 120c70 -80 140 -80 210 0c70 80 140 80 210 0c70 -80 140 -80 210 0c70 80 140 80 210 0c70 -80 140 -80 210 0c70 80 140 80 210 0");offset-distance:28%;animation:rollen 22s linear infinite}
+.kugel{animation:drehen 2.750s linear infinite}
+.wagen{animation:fahren 9s ease-in-out infinite}
+.rad{transform-box:fill-box;transform-origin:center;animation:raddreh 9s ease-in-out infinite}
+.zz{animation:zzz 4s ease-in-out infinite}
+@keyframes schwingen{0%,100%{transform:rotate(-3.500deg)}50%{transform:rotate(3.500deg)}}
+@keyframes funkeln{50%{opacity:.25}}
+@keyframes steigen{0%,100%{transform:translateY(14px)}50%{transform:translateY(-8px)}}
+@keyframes drehen{to{transform:rotate(360deg)}}
+@keyframes rollen{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes fahren{0%,100%{transform:translateX(0)}50%{transform:translateX(-90px)}}
+@keyframes raddreh{0%,100%{transform:rotate(0)}50%{transform:rotate(-170deg)}}
+@keyframes zzz{0%,100%{transform:translateY(5px)}50%{transform:translateY(-7px)}}
+@media(max-width:760px){.navlinks{display:none!important}}
+@media(prefers-reduced-motion:reduce){.schwing,.funkel,.sonne,.strahl,.rollt,.kugel,.wagen,.rad,.zz{animation:none}}
+</style>
+</helmet>
+<div style="background: #2f2645; color: #2f2645; font-family: Montserrat, Verdana, sans-serif; font-weight: 400; font-size: 18px; line-height: 1.65; overflow: hidden">
+
+<section id="oben" style="background: #2f2645; color: #f4eefb; position: relative">
+<svg viewBox="0 0 1360 800" preserveAspectRatio="xMidYMin slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g fill="#c7b9dc"><circle class="funkel" cx="70" cy="170" r="3"></circle><circle cx="410" cy="124" r="2.500"></circle><circle class="funkel" cx="610" cy="190" r="4" style="animation-delay: -1s"></circle><circle cx="742" cy="118" r="2.500"></circle><circle class="funkel" cx="1290" cy="210" r="4" style="animation-delay: -2s"></circle><circle cx="1326" cy="430" r="2.500"></circle><circle class="funkel" cx="700" cy="560" r="3" style="animation-delay: -3s"></circle><circle cx="40" cy="600" r="3"></circle><circle class="funkel" cx="560" cy="700" r="3" style="animation-delay: -1.500s"></circle><circle cx="1230" cy="690" r="3"></circle></g></svg>
+<header style="position: relative; max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#oben" aria-label="MiWiWa, zur Startseite" style="display: flex; align-items: center; min-height: 44px">
+<svg viewBox="0 0 760.81 122.47" role="img" aria-label="MiWiWa" style="width: clamp(112px, 29vw, 176px); height: auto; display: block"><path fill="#f4d0ad" d="M717.93,0c-23.63,0-42.87,19.24-42.87,42.87v36.72c0,4.99-4.06,9.06-9.06,9.06s-9.05-4.07-9.05-9.06v-36.72c0-23.63-19.24-42.87-42.88-42.87s-42.87,19.24-42.87,42.87v36.45c0,4.99-4.06,9.05-9.06,9.05s-9.05-4.06-9.05-9.05V16.91c0-9.34-7.57-16.91-16.91-16.91s-16.91,7.57-16.91,16.91v62.41c0,23.63,19.24,42.87,42.87,42.87s42.88-19.24,42.88-42.87v-36.45c0-4.99,4.06-9.05,9.05-9.05s9.06,4.06,9.06,9.05v36.72c0,23.65,19.24,42.88,42.87,42.88,20.87,0,38.3-14.99,42.11-34.76h18.88v17.85c0,9.33,7.57,16.91,16.91,16.91s16.91-7.58,16.91-16.91v-62.69c0-23.63-19.24-42.87-42.88-42.87ZM708.88,53.89v-11.02c0-4.99,4.06-9.05,9.05-9.05s9.06,4.06,9.06,9.05v11.02h-18.11Z"></path><path fill="#c6b8db" d="M198.66,122.33c-23.64,0-42.87-19.23-42.87-42.87v-36.45c0-4.99-4.06-9.05-9.05-9.05s-9.05,4.06-9.05,9.05v36.45c0,23.64-19.23,42.87-42.87,42.87s-42.87-19.23-42.87-42.87v-36.45c0-4.99-4.06-9.05-9.05-9.05s-9.05,4.06-9.05,9.05v62.41c0,9.34-7.57,16.91-16.91,16.91S0,114.76,0,105.42v-62.41C0,19.37,19.23.14,42.87.14s42.87,19.23,42.87,42.87v36.45c0,4.99,4.06,9.05,9.05,9.05s9.05-4.06,9.05-9.05v-36.45C103.86,19.37,123.09.14,146.73.14s42.87,19.23,42.87,42.87v36.45c0,4.99,4.06,9.05,9.05,9.05s9.05-4.06,9.05-9.05v-16.51c0-9.34,7.57-16.91,16.91-16.91s16.91,7.57,16.91,16.91v16.51c0,23.64-19.23,42.87-42.87,42.87Z"></path><path fill="#c6b8db" d="M224.62,41.87c-9.34,0-16.91-7.57-16.91-16.91v-7.91c0-9.34,7.57-16.91,16.91-16.91s16.91,7.57,16.91,16.91v7.91c0,9.34-7.57,16.91-16.91,16.91Z"></path><path fill="#a8d19f" d="M484.26,122.33c-9.34,0-16.91-7.57-16.91-16.91v-42.48c0-9.34,7.57-16.91,16.91-16.91s16.91,7.57,16.91,16.91v42.48c0,9.34-7.57,16.91-16.91,16.91Z"></path><path fill="#a8d19f" d="M501.17,24.95c0,9.34-7.57,16.91-16.91,16.91-.41,0-.82-.01-1.23-.06-.27,0-.52-.03-.79-.07-.15-.01-.31-.03-.48-.06-.9-.13-1.78-.34-2.62-.61-.23-.07-.45-.14-.68-.24-.93-.32-1.82-.75-2.66-1.23-.23-.14-.45-.27-.66-.42-.92-.58-1.78-1.24-2.55-1.99-.25-.24-.49-.49-.73-.75-.23-.24-.44-.48-.65-.73-.01-.01-.03-.04-.04-.06-.23-.27-.44-.55-.63-.83-.21-.28-.41-.58-.59-.87h-11.58c-5.03,0-9.12,4.09-9.12,9.12v35.71c0,23.24-18.59,42.77-41.42,43.53-11.75.38-22.84-3.89-31.27-12.03-8.43-8.14-13.06-19.09-13.06-30.82v-35.76c0-5.21-3.92-9.57-8.74-9.74-3.37-.08-5.58,1.55-6.61,2.55-1.03.99-2.76,3.16-2.76,6.5v35.78c0,23.24-18.59,42.77-41.42,43.53-.51.01-1,.03-1.49.03-11.17,0-21.7-4.26-29.78-12.06-8.43-8.14-13.06-19.09-13.06-30.82V17.04c0-9.34,7.57-16.91,16.91-16.91s16.91,7.57,16.91,16.91v62.41c0,3.34,1.73,5.51,2.76,6.51,1.03,1,3.2,2.65,6.61,2.54,4.82-.15,8.74-4.52,8.74-9.72v-35.78c0-11.71,4.64-22.66,13.06-30.82,8.43-8.14,19.52-12.41,31.26-12.02,22.84.76,41.43,20.29,41.43,43.53v35.76c0,3.34,1.73,5.51,2.76,6.51,1.03,1,3.23,2.68,6.62,2.54,4.81-.15,8.72-4.52,8.72-9.72v-35.71c0-23.67,19.26-42.94,42.94-42.94h25.9c9.15,0,16.59,7.26,16.9,16.32v8.5Z"></path></svg>
+</a>
+<nav aria-label="Hauptmenü" style="display: flex; align-items: center; gap: 32px; font-size: 16px; font-weight: 500">
+<div class="navlinks" style="display: flex; align-items: center; gap: 32px">
+<a href="#kurse" style="color: #f4eefb; text-decoration: none; padding: 10px 0">Kurse</a>
+<a href="#packliste" style="color: #f4eefb; text-decoration: none; padding: 10px 0">Packliste</a>
+<a href="#kosten" style="color: #f4eefb; text-decoration: none; padding: 10px 0">Kosten</a>
+</div>
+<a href="#kontakt" style="color: #f4eefb; text-decoration: none; padding: 11px 24px; border: 2px solid #c7b9dc; border-radius: 99px; white-space: nowrap">Platz anfragen</a>
+</nav>
+</header>
+
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 0 24px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<h1 style="margin: 0; font-weight: 300; font-size: clamp(42px, 6vw, 82px); line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance">Nachts um drei kommen die Fragen.</h1>
+<p style="margin: 0; max-width: 29em; font-size: 20px; color: #ddd2ec">Holt euch die Antworten vorher. In unseren Kursen für werdende Eltern geht es um Hilfsmittel, Spielzeug und alles, worauf ihr bei eurem Kind achten könnt.</p>
+<a href="#kurse" style="background: #f5d1ae; color: #2f2645; text-decoration: none; font-weight: 600; padding: 16px 32px; border-radius: 99px">Kurse ansehen</a>
+</div>
+<svg viewBox="0 0 560 600" aria-hidden="true" style="flex: 1 1 400px; min-width: 0; max-width: 560px; height: auto; overflow: visible">
+<g class="schwing" style="transform-origin: 280px 22px; animation-duration: 9s">
+<path d="M280 24V96" stroke="#8d7cab" stroke-width="4"></path><circle cx="280" cy="22" r="13" fill="#f5d1ae"></circle>
+<path d="M84 214C84 134 172 104 280 104S476 134 476 214" fill="none" stroke="#c7b9dc" stroke-width="34" stroke-linecap="round"></path>
+<g class="schwing" style="transform-origin: 84px 214px; animation-delay: -1s">
+<path d="M84 214V318" stroke="#8d7cab" stroke-width="4"></path>
+<circle cx="84" cy="384" r="68" fill="#f5d1ae"></circle><circle cx="118" cy="346" r="10" fill="#e9bd93"></circle><circle cx="48" cy="424" r="7" fill="#e9bd93"></circle>
+<path d="M54 384q9 8 18 0M94 384q9 8 18 0M76 404q8 7 16 0" fill="none" stroke="#2f2645" stroke-width="4.500" stroke-linecap="round"></path>
+<circle cx="50" cy="400" r="7" fill="#f0b592"></circle><circle cx="118" cy="400" r="7" fill="#f0b592"></circle>
+</g>
+<g class="schwing" style="transform-origin: 280px 104px; animation-duration: 7s; animation-delay: -3s">
+<path d="M280 120V416" stroke="#8d7cab" stroke-width="4"></path>
+<path d="M248 528v26M272 532v26M306 532v26M330 528v26" stroke="#8d7cab" stroke-width="12" stroke-linecap="round"></path>
+<g fill="#f8f4fd"><circle cx="244" cy="482" r="34"></circle><circle cx="272" cy="454" r="38"></circle><circle cx="312" cy="458" r="36"></circle><circle cx="338" cy="488" r="32"></circle><circle cx="312" cy="508" r="34"></circle><circle cx="268" cy="510" r="34"></circle></g>
+<rect x="194" y="452" width="58" height="66" rx="29" fill="#c7b9dc"></rect><path d="M196 466q-22 2 -24 18q18 4 28 -6M250 466q20 0 24 14q-16 6 -27 -4" fill="#c7b9dc"></path>
+<path d="M206 482q6 6 12 0M228 482q6 6 12 0M219 498q4 4 8 0" fill="none" stroke="#2f2645" stroke-width="4" stroke-linecap="round"></path>
+</g>
+<g class="schwing" style="transform-origin: 476px 214px; animation-duration: 5.500s; animation-delay: -2s">
+<path d="M476 214V290" stroke="#8d7cab" stroke-width="4"></path>
+<path d="M476 298L496 338L540 344L508 375L516 419L476 398L436 419L444 375L412 344L456 338Z" fill="#a9d2a0" stroke="#a9d2a0" stroke-width="22" stroke-linejoin="round"></path>
+<path d="M452 360q7 7 14 0M486 360q7 7 14 0M470 376q6 6 12 0" fill="none" stroke="#2f2645" stroke-width="4.500" stroke-linecap="round"></path>
+</g>
+</g>
+</svg>
+</div>
+<svg viewBox="0 0 1360 110" preserveAspectRatio="none" aria-hidden="true" style="position: relative; display: block; width: 100%; height: 110px; margin-bottom: -1px"><path d="M0 110V60C200 0 420 0 680 56S1160 110 1360 40V110Z" fill="#463763"></path></svg>
+</section>
+
+<section style="position: relative; margin-top: -1px; background: #463763; color: #f4eefb; padding: 56px 24px 40px">
+<div style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(32px, 4vw, 50px); line-height: 1.15; letter-spacing: -0.02em">Zum Beispiel diese hier</h2>
+<div>
+<details open="{{ true }}" style="border-bottom: 2px solid #6b5a8c"><summary style="display: flex; align-items: center; gap: 24px; min-height: 92px"><svg viewBox="0 0 60 60" aria-hidden="true" style="width: 52px; height: 52px; flex: none"><circle class="kopf" cx="30" cy="30" r="28" fill="#8d7cab"></circle><g class="zu"><path d="M15 30q5 5 10 0M35 30q5 5 10 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g><g class="auf" fill="#2f2645"><circle cx="20" cy="28" r="3.500"></circle><circle cx="40" cy="28" r="3.500"></circle><path d="M24 38q6 6 12 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g></svg><span style="font-size: clamp(21px, 2.400vw, 30px); font-weight: 300; line-height: 1.3">Darf ein Kissen ins Babybett?</span></summary><p style="margin: 0; padding: 0 0 28px 76px; max-width: 36em; color: #e6ddf2">Nein. Auch Nestchen, lose Decken und große Kuscheltiere bleiben draußen, weil sie Mund und Nase verdecken können. Besser sind eine feste Matratze, ein passender Schlafsack und die Rückenlage.</p></details>
+<details style="border-bottom: 2px solid #6b5a8c"><summary style="display: flex; align-items: center; gap: 24px; min-height: 92px"><svg viewBox="0 0 60 60" aria-hidden="true" style="width: 52px; height: 52px; flex: none"><circle class="kopf" cx="30" cy="30" r="28" fill="#8d7cab"></circle><g class="zu"><path d="M15 30q5 5 10 0M35 30q5 5 10 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g><g class="auf" fill="#2f2645"><circle cx="20" cy="28" r="3.500"></circle><circle cx="40" cy="28" r="3.500"></circle><path d="M24 38q6 6 12 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g></svg><span style="font-size: clamp(21px, 2.400vw, 30px); font-weight: 300; line-height: 1.3">Lernt es mit einer Lauflernhilfe schneller laufen?</span></summary><p style="margin: 0; padding: 0 0 28px 76px; max-width: 36em; color: #e6ddf2">Eher später. Kinderärzte raten von den rollenden Gestellen ab, auch weil damit jedes Jahr viele Unfälle passieren. Barfuß und an der Sofakante übt es sich besser.</p></details>
+<details style="border-bottom: 2px solid #6b5a8c"><summary style="display: flex; align-items: center; gap: 24px; min-height: 92px"><svg viewBox="0 0 60 60" aria-hidden="true" style="width: 52px; height: 52px; flex: none"><circle class="kopf" cx="30" cy="30" r="28" fill="#8d7cab"></circle><g class="zu"><path d="M15 30q5 5 10 0M35 30q5 5 10 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g><g class="auf" fill="#2f2645"><circle cx="20" cy="28" r="3.500"></circle><circle cx="40" cy="28" r="3.500"></circle><path d="M24 38q6 6 12 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g></svg><span style="font-size: clamp(21px, 2.400vw, 30px); font-weight: 300; line-height: 1.3">Wie viel Spielzeug braucht ein Neugeborenes?</span></summary><p style="margin: 0; padding: 0 0 28px 76px; max-width: 36em; color: #e6ddf2">Fast keins. Am Anfang sind eure Gesichter und Stimmen am spannendsten. Mit etwa drei bis vier Monaten wird Greifen interessant, dann reicht ein leichter Greifling.</p></details>
+<details><summary style="display: flex; align-items: center; gap: 24px; min-height: 92px"><svg viewBox="0 0 60 60" aria-hidden="true" style="width: 52px; height: 52px; flex: none"><circle class="kopf" cx="30" cy="30" r="28" fill="#8d7cab"></circle><g class="zu"><path d="M15 30q5 5 10 0M35 30q5 5 10 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g><g class="auf" fill="#2f2645"><circle cx="20" cy="28" r="3.500"></circle><circle cx="40" cy="28" r="3.500"></circle><path d="M24 38q6 6 12 0" fill="none" stroke="#2f2645" stroke-width="3.500" stroke-linecap="round"></path></g></svg><span style="font-size: clamp(21px, 2.400vw, 30px); font-weight: 300; line-height: 1.3">Brauchen wir ein Babyphone?</span></summary><p style="margin: 0; padding: 0 0 28px 76px; max-width: 36em; color: #e6ddf2">Kommt auf eure Wohnung an. Auf zwei Zimmern hört ihr euer Baby auch so. Bei mehreren Etagen oder mit Garten lohnt es sich.</p></details>
+</div>
+</div>
+</section>
+
+<div aria-hidden="true" style="margin-top: -1px; background: #463763; position: relative; height: 330px; overflow: hidden">
+<svg class="sonne" viewBox="0 0 400 400" style="position: absolute; left: 50%; margin-left: -200px; top: 20px; width: 400px; height: 400px"><g class="strahl" stroke="#f5d1ae" stroke-width="20" stroke-linecap="round"><path d="M200 30V52M200 348V370M30 200H52M348 200H370M80 80L95 95M305 305L320 320M320 80L305 95M95 305L80 320M135 43L143 63M257 337L265 357M265 43L257 63M143 337L135 357M43 135L63 143M337 257L357 265M43 265L63 257M337 143L357 135"></path></g><circle cx="200" cy="200" r="116" fill="#f5d1ae"></circle><g fill="#2f2645"><circle cx="166" cy="172" r="7"></circle><circle cx="234" cy="172" r="7"></circle></g><path d="M182 192q18 16 36 0" fill="none" stroke="#2f2645" stroke-width="7" stroke-linecap="round"></path><circle cx="142" cy="192" r="12" fill="#f0b592"></circle><circle cx="258" cy="192" r="12" fill="#f0b592"></circle></svg>
+<svg viewBox="0 0 1360 130" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 130px"><path d="M0 130V80C260 -10 520 10 760 50S1180 110 1360 30V130Z" fill="#f3eefa"></path></svg>
+</div>
+
+<div class="hell">
+<section id="kurse" style="position: relative; margin-top: -1px; background: #f3eefa; padding: 48px 0 112px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+<h2 style="margin: 0 auto; max-width: 15em; text-align: center; font-weight: 300; font-size: clamp(36px, 5vw, 64px); line-height: 1.12; letter-spacing: -0.03em; text-wrap: balance">Drei Kurse, mit denen ihr mitwachst</h2>
+</div>
+<svg viewBox="0 0 1200 200" aria-hidden="true" style="display: block; width: 100%; height: auto; margin: 24px 0 40px; overflow: visible"><g fill="none" stroke-width="26" stroke-linecap="round"><path stroke="#f5d1ae" d="M810 120c70 -80 140 -80 210 0c70 80 140 80 210 0"></path><path stroke="#a9d2a0" d="M390 120c70 -80 140 -80 210 0c70 80 140 80 210 0"></path><path stroke="#c7b9dc" d="M-30 120c70 -80 140 -80 210 0c70 80 140 80 210 0"></path></g><g class="rollt"><g transform="translate(0 -43)"><g class="kugel"><circle r="30" fill="#463763"></circle><circle cx="-10" cy="-4" r="4" fill="#fff"></circle><circle cx="10" cy="-4" r="4" fill="#fff"></circle><path d="M-7 8q7 7 14 0" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"></path><path d="M0 -29q-3 -12 7 -13" fill="none" stroke="#463763" stroke-width="4" stroke-linecap="round"></path></g></g></g></svg>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 56px 64px">
+<article style="display: flex; flex-direction: column; gap: 14px">
+<div style="font-weight: 600">Vor der Geburt</div>
+<h3 style="margin: 0; font-weight: 400; font-size: 32px; line-height: 1.2; letter-spacing: -0.02em">Mit Ruhe vorbereiten</h3>
+<p style="margin: 0">Erstausstattung, die reicht. Ein sicherer Schlafplatz. Hilfsmittel im Vergleich und was ihr gebraucht kaufen könnt.</p>
+<p style="margin: 0; padding-top: 8px; font-weight: 600">[DAUER], [PREIS]</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 14px">
+<div style="font-weight: 600">Die ersten Wochen</div>
+<h3 style="margin: 0; font-weight: 400; font-size: 32px; line-height: 1.2; letter-spacing: -0.02em">Wissen, worauf es ankommt</h3>
+<p style="margin: 0">Halten, tragen, wickeln. Signale lesen, Gefahren im Haushalt erkennen und wissen, wann ihr ärztlichen Rat braucht.</p>
+<p style="margin: 0; padding-top: 8px; font-weight: 600">[DAUER], [PREIS]</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 14px">
+<div style="font-weight: 600">Das erste Jahr</div>
+<h3 style="margin: 0; font-weight: 400; font-size: 32px; line-height: 1.2; letter-spacing: -0.02em">Wachsen und spielen</h3>
+<p style="margin: 0">Spielzeug nach Alter. Greifen, drehen und krabbeln begleiten. Was Entwicklung eher bremst und welche Spielideen nichts kosten.</p>
+<p style="margin: 0; padding-top: 8px; font-weight: 600">[DAUER], [PREIS]</p>
+</article>
+</div>
+</section>
+
+<section id="packliste" style="position: relative; margin-top: -1px; background: #ffffff; padding: 104px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 64px">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(36px, 5vw, 64px); line-height: 1.12; letter-spacing: -0.03em; text-wrap: balance">Was in den Wagen kommt</h2>
+<p style="margin: 0; max-width: 32em; font-size: 20px">Und was ihr im Laden stehen lassen könnt. Ein Auszug aus der Liste, die ihr im Kurs bekommt.</p>
+</div>
+<svg viewBox="0 0 420 280" aria-hidden="true" style="flex: 0 1 420px; min-width: 0; height: auto; overflow: visible"><path d="M0 268H420" stroke="#c7b9dc" stroke-width="8" stroke-linecap="round"></path><g class="wagen"><path d="M338 134L390 78H414" fill="none" stroke="#463763" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="238" cy="104" r="42" fill="#f5d1ae"></circle><path d="M236 62q-4 -16 10 -16" fill="none" stroke="#463763" stroke-width="5" stroke-linecap="round"></path><circle cx="224" cy="98" r="4.500" fill="#2f2645"></circle><circle cx="254" cy="98" r="4.500" fill="#2f2645"></circle><path d="M232 108q7 7 14 0" fill="none" stroke="#2f2645" stroke-width="4" stroke-linecap="round"></path><path d="M112 128A92 92 0 0 1 204 36V128Z" fill="#c7b9dc"></path><path d="M112 128H344Q344 212 264 212H192Q112 212 112 128Z" fill="#a9d2a0"></path><path d="M160 208L156 236M296 208L300 236" stroke="#463763" stroke-width="10" stroke-linecap="round"></path><g class="rad"><circle cx="156" cy="238" r="26" fill="#fff" stroke="#463763" stroke-width="10"></circle><path d="M156 220V256M138 238H174" stroke="#463763" stroke-width="5"></path></g><g class="rad"><circle cx="300" cy="238" r="26" fill="#fff" stroke="#463763" stroke-width="10"></circle><path d="M300 220V256M282 238H318" stroke="#463763" stroke-width="5"></path></g></g></svg>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px">
+<div style="background: #e8f4e5; border-radius: 40px; padding: 40px; display: flex; flex-direction: column; gap: 24px">
+<h3 style="margin: 0; font-weight: 600; font-size: 20px">Kommt mit</h3>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Babyschale fürs Auto</div><div>Sie muss zu eurem Auto passen. Den Einbau übt ihr vor der Geburt.</div></div>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Schlafsack</div><div>Ersetzt die Decke und rutscht nicht über den Kopf, wenn die Größe stimmt.</div></div>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Babytrage</div><div>Probiert mehrere an und lasst euch das Anlegen zeigen.</div></div>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Ein Greifling</div><div>Leicht, aus einem Stück, ohne lose Kleinteile.</div></div>
+</div>
+<div style="background: #fcf0e3; border-radius: 40px; padding: 40px; display: flex; flex-direction: column; gap: 24px">
+<h3 style="margin: 0; font-weight: 600; font-size: 20px">Bleibt im Laden</h3>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Nestchen und Kissen</div><div>Gehören nicht ins Babybett, weil sie Mund und Nase verdecken können.</div></div>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Lauflernhilfe</div><div>Hohe Unfallgefahr, und das Laufen kommt damit eher später.</div></div>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Flaschenwärmer</div><div>Ein Topf mit warmem Wasser kann das auch.</div></div>
+<div><div style="font-size: 28px; font-weight: 300; line-height: 1.25">Schuhe vor den ersten Schritten</div><div>Barfuß spüren Babyfüße den Boden am besten.</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="position: relative; margin-top: -1px; background: #a9d2a0; padding: 96px 24px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 72px">
+<div style="flex: 0 1 320px; min-width: 240px"><div data-picture-slot="" style="width: 100%; aspect-ratio: 1 / 1; background: #e8f4e5; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 16px">Foto Kursleitung</div></div>
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-weight: 300; font-size: clamp(27px, 3.200vw, 42px); line-height: 1.28; letter-spacing: -0.02em; text-wrap: pretty">Bei uns dürft ihr unsicher sein, dazwischenreden und zweimal nachhaken. Was in der Runde erzählt wird, bleibt dort.</p>
+<p style="margin: 0"><strong style="font-weight: 600">[NAME]</strong>, [AUSBILDUNG, ERFAHRUNG]</p>
+</div>
+</div>
+</section>
+
+<section id="kosten" style="position: relative; margin-top: -1px; background: #ffffff; padding: 104px 24px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(36px, 5vw, 64px); line-height: 1.12; letter-spacing: -0.03em">Was es kostet</h2>
+<div style="overflow-x: auto">
+<table style="width: 100%; min-width: 560px; border-collapse: collapse; font-size: 20px; text-align: left">
+<thead><tr style="font-size: 16px"><th style="padding: 12px 24px 12px 0; font-weight: 600">Kurs</th><th style="padding: 12px 24px 12px 0; font-weight: 600">Termine</th><th style="padding: 12px 24px 12px 0; font-weight: 600">Dauer</th><th style="padding: 12px 0; font-weight: 600; text-align: right">Preis pro Familie</th></tr></thead>
+<tbody>
+<tr style="border-top: 2px solid #c7b9dc"><td style="padding: 22px 24px 22px 0">Mit Ruhe vorbereiten</td><td style="padding: 22px 24px 22px 0">[ANZAHL]</td><td style="padding: 22px 24px 22px 0">[DAUER]</td><td style="padding: 22px 0; text-align: right; font-weight: 600">[PREIS]</td></tr>
+<tr style="border-top: 2px solid #c7b9dc"><td style="padding: 22px 24px 22px 0">Wissen, worauf es ankommt</td><td style="padding: 22px 24px 22px 0">[ANZAHL]</td><td style="padding: 22px 24px 22px 0">[DAUER]</td><td style="padding: 22px 0; text-align: right; font-weight: 600">[PREIS]</td></tr>
+<tr style="border-top: 2px solid #c7b9dc"><td style="padding: 22px 24px 22px 0">Wachsen und spielen</td><td style="padding: 22px 24px 22px 0">[ANZAHL]</td><td style="padding: 22px 24px 22px 0">[DAUER]</td><td style="padding: 22px 0; text-align: right; font-weight: 600">[PREIS]</td></tr>
+<tr style="border-top: 2px solid #463763; font-weight: 600"><td style="padding: 22px 24px 22px 0">Alle drei zusammen</td><td style="padding: 22px 24px 22px 0">[ANZAHL]</td><td style="padding: 22px 24px 22px 0">[DAUER]</td><td style="padding: 22px 0; text-align: right">[PREIS]</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 40px 56px">
+<div><h3 style="margin: 0 0 8px; font-weight: 600; font-size: 20px">Müssen wir zu zweit kommen?</h3><p style="margin: 0">Nein. Kommt allein, zu zweit oder mit der Person, die euch nach der Geburt unterstützt.</p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 600; font-size: 20px">Wann passt der Kurs?</h3><p style="margin: 0">Am besten, bevor ihr groß einkauft. Empfohlen ab der [ZAHL]. Woche.</p></div>
+<div><h3 style="margin: 0 0 8px; font-weight: 600; font-size: 20px">Wo findet er statt?</h3><p style="margin: 0">[ADRESSE ODER ONLINE]</p></div>
+</div>
+</div>
+</section>
+</div>
+
+<div aria-hidden="true" style="position: relative; margin-top: -1px; background: #ffffff; height: 140px"><svg viewBox="0 0 1360 140" preserveAspectRatio="none" style="display: block; width: 100%; height: 141px"><path d="M0 141V90C240 0 480 10 760 70S1200 90 1360 20V141Z" fill="#c7b9dc"></path><path d="M0 141V120C260 60 560 60 800 100S1200 130 1360 80V141Z" fill="#2f2645"></path></svg></div>
+<section id="kontakt" style="position: relative; margin-top: -1px; background: #2f2645; color: #f4eefb; padding: 64px 24px 96px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 88px; align-items: center">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px">
+<svg viewBox="0 0 260 180" aria-hidden="true" style="width: 260px; max-width: 100%; height: auto; overflow: visible"><path d="M132 22A72 72 0 1 0 160 134A62 62 0 0 1 132 22Z" fill="#f5d1ae" stroke="#f5d1ae" stroke-width="10" stroke-linejoin="round"></path><path d="M50 92q7 7 14 0M80 98q7 7 14 0M66 118q6 5 12 1" fill="none" stroke="#2f2645" stroke-width="4.500" stroke-linecap="round"></path><g fill="none" stroke="#c7b9dc" stroke-linecap="round" stroke-linejoin="round"><path class="zz" d="M168 78h16l-16 18h16" stroke-width="6"></path><path class="zz" d="M196 42h20l-20 24h20" stroke-width="7" style="animation-delay: -1s"></path><path class="zz" d="M226 0h24l-24 28h24" stroke-width="8" style="animation-delay: -2s"></path></g></svg>
+<h2 style="margin: 0; font-weight: 300; font-size: clamp(36px, 5vw, 64px); line-height: 1.12; letter-spacing: -0.03em; text-wrap: balance">Eine Frage weniger für heute Nacht</h2>
+<p style="margin: 0; max-width: 28em; font-size: 20px; color: #ddd2ec">Schreibt uns euren Geburtstermin, dann schlagen wir euch einen Kurs vor. Die Anfrage ist unverbindlich.</p>
+</div>
+<form onSubmit="{{ senden }}" style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 20px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 16px">Euer Name<input type="text" name="name" autocomplete="name" style="box-sizing: border-box; width: 100%; height: 56px; border: 0; border-radius: 28px; padding: 0 24px; background: #f4eefb; color: #2f2645"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 16px">E-Mail<input type="email" name="email" autocomplete="email" style="box-sizing: border-box; width: 100%; height: 56px; border: 0; border-radius: 28px; padding: 0 24px; background: #f4eefb; color: #2f2645"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500; font-size: 16px">Errechneter Geburtstermin<input type="date" name="termin" style="box-sizing: border-box; width: 100%; height: 56px; border: 0; border-radius: 28px; padding: 0 24px; background: #f4eefb; color: #2f2645"></label>
+<button type="submit" style="margin-top: 8px; min-height: 58px; border: 0; border-radius: 99px; background: #f5d1ae; color: #2f2645; font-weight: 600; font-size: 18px; cursor: pointer">{{ knopf }}</button>
+</form>
+</div>
+</section>
+<footer style="background: #2f2645; color: #ddd2ec; padding: 0 24px 40px"><div style="max-width: 1120px; margin: 0 auto; padding-top: 28px; border-top: 2px solid #463763; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 16px"><span>MiWiWa. Mit Wissen wachsen.</span><span style="display: flex; gap: 28px"><a href="#oben" style="color: #ddd2ec; padding: 8px 0">Impressum</a><a href="#oben" style="color: #ddd2ec; padding: 8px 0">Datenschutz</a></span></div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":6140}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { gesendet: false }; }
+renderVals() {
+return {
+senden: (e) => { e.preventDefault(); this.setState({ gesendet: true }); },
+knopf: this.state.gesendet ? 'Schlaft gut, wir melden uns.' : 'Unverbindlich anfragen'
+};
+}
+}
+</script>
+</body>
+</html>
