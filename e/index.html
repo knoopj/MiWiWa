@@ -32,6 +32,10 @@ button,input,select,textarea{font:inherit}
 .person:has(.foto:hover) .schwung path,.name:hover .schwung path,.gezeigt .schwung path{stroke-dashoffset:0}
 .auswahl{cursor:pointer;touch-action:pan-y}
 .auswahl g>*{transform-box:fill-box;transform-origin:50% 50%;transition:fill .45s,stroke .45s,opacity .5s,transform .5s cubic-bezier(.3,1.500,.5,1)}
+.begriff button{background:linear-gradient(#d9cce6,#d9cce6) 0 92%/100% 38% no-repeat;transition:background-size .35s cubic-bezier(.3,0,.2,1)}
+.begriff.offen button{background-size:100% 100%}
+.fenster{opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .28s,transform .35s cubic-bezier(.2,.7,.2,1),visibility 0s .3s}
+.begriff.offen .fenster{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 .welle path{transform-box:fill-box;transform-origin:50% 100%;animation:wogen 13s ease-in-out infinite}
 .karte{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}.karte:hover{transform:translateY(-5px);box-shadow:0 18px 40px -22px rgba(58,50,61,.45)}
 .navlinks a{background:linear-gradient(#a793c4,#a793c4) 0 82%/0 2px no-repeat;transition:background-size .35s}.navlinks a:nth-child(2){background-image:linear-gradient(#86b47c,#86b47c)}.navlinks a:nth-child(3){background-image:linear-gradient(#dfa470,#dfa470)}.navlinks a:hover{background-size:100% 2px}
@@ -43,7 +47,7 @@ button,input,select,textarea{font:inherit}
 @media(min-width:960px){.ueber{margin:-56px 0 -72px}}
 @media(max-width:959px){.ueber{margin:0 0 -72px}}
 @media(max-width:820px){.navlinks{display:none!important}}
-@media(prefers-reduced-motion:reduce){.zieh,.atem,.welle path{animation:none}.kontakt::after,.schwung path,.auswahl g>*{transition:none}.karte,.karte:hover,.navlinks a{transition:none;transform:none}}
+@media(prefers-reduced-motion:reduce){.zieh,.atem,.welle path{animation:none}.kontakt::after,.schwung path,.auswahl g>*,.fenster,.begriff button{transition:none}.karte,.karte:hover,.navlinks a{transition:none;transform:none}}
 </style>
 </helmet>
 <div style="background: #f3ece4; color: #3a323d; font-family: 'Albert Sans', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; font-size: 18px; line-height: 1.65; overflow: clip" ref="{{ seite }}">
@@ -145,7 +149,7 @@ button,input,select,textarea{font:inherit}
 <div style="max-width: 1136px; margin: 0 auto; display: flex; flex-direction: column; gap: 104px">
 <div style="max-width: 820px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; gap: 24px">
 <h2 data-auf style="margin: 0; font-family: Newsreader, Georgia, serif; font-weight: 300; letter-spacing: -0.02em; font-size: clamp(36px, 4.400vw, 58px); line-height: 1.12; text-wrap: balance">Mit Wissen, Erfahrung und ganz viel Empathie</h2>
-<p style="margin: 0; font-size: 20px">Seit über zehn Jahren begleiten wir Kinder und ihre Familien in unserer gemeinsamen Kinderphysiotherapiepraxis. Beide sind wir Kinder-Bobath-Therapeutinnen, und besonders am Herzen liegen uns Frühgeborene, Säuglinge und Kleinkinder.</p>
+<p style="margin: 0; font-size: 20px">Seit über zehn Jahren begleiten wir Kinder und ihre Familien in unserer gemeinsamen Kinderphysiotherapiepraxis. Beide sind wir <span ref="{{ begriff }}" class="begriff {{ begriffKlasse }}" onPointerEnter="{{ begriffRein }}" onPointerLeave="{{ begriffRaus }}" style="position: relative; display: inline-block; z-index: 20"><button type="button" aria-expanded="{{ begriffAuf }}" aria-describedby="bobath" onPointerDown="{{ begriffZeiger }}" onClick="{{ begriffKlick }}" onBlur="{{ begriffZu }}" onKeyDown="{{ begriffTaste }}" style="font: inherit; letter-spacing: inherit; color: inherit; border: 0; margin: 0; padding: 0 3px; border-radius: 4px; cursor: help">Kinder-Bobath-Therapeutinnen</button><span id="bobath" role="tooltip" class="fenster" style="position: absolute; left: 50%; bottom: {{ begriffUnten }}; top: {{ begriffOben }}; width: {{ begriffBreite }}; margin-left: {{ begriffLinks }}; padding: 14px 0; box-sizing: border-box; text-align: left; font-size: 16px; line-height: 1.55; font-weight: 400"><span style="display: block; background: #faf6f1; border: 1px solid #d3c7dc; border-radius: 24px; padding: 24px 26px 26px; box-shadow: 0 24px 50px -24px rgba(58,50,61,.5)"><svg viewBox="0 0 96 8" aria-hidden="true" style="display: block; width: 60px; height: 5px; margin-bottom: 14px"><path d="M4 4H24" stroke="#c6b8db" stroke-width="7" stroke-linecap="round"/><path d="M38 4H58" stroke="#a8d19f" stroke-width="7" stroke-linecap="round"/><path d="M72 4H92" stroke="#f4d0ad" stroke-width="7" stroke-linecap="round"/></svg><span style="display: block; margin-bottom: 8px; font-family: Newsreader, Georgia, serif; font-weight: 300; font-size: 27px; line-height: 1.2; letter-spacing: -0.02em">Was heißt Kinder-Bobath?</span><span style="display: block">Eine Zusatzausbildung in der Physiotherapie, benannt nach dem Ehepaar Bobath. Sie ist auf Babys und Kinder ausgerichtet, die in ihrer Bewegung oder Entwicklung besondere Unterstützung brauchen.</span><span style="display: block; margin-top: 10px; color: #554b58">Für euch heißt das: Wir schauen genau hin, wie sich Babys bewegen, und zeigen euch, was im Alltag guttut.</span></span></span></span>, und besonders am Herzen liegen uns Frühgeborene, Säuglinge und Kleinkinder.</p>
 <p style="margin: 0; color: #554b58">Was uns wichtig ist? Eine entspannte Atmosphäre, ehrlicher Austausch und ganz viel Raum für eure Fragen. Ohne erhobenen Zeigefinger.</p>
 </div>
 <div class="person" style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 72px">
@@ -189,7 +193,7 @@ button,input,select,textarea{font:inherit}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":7022}}'>
 class Component extends DCLogic {
-constructor(p) { super(p); this.state = { gesendet: false, spielText: 'Spielt mal: Was zählt wirklich?' }; this.seite = { current: null }; this.waechter = []; this.uhren = []; }
+constructor(p) { super(p); this.begriff = { current: null }; this.zeiger = ''; this.state = { gesendet: false, offen: false, breite: 400, links: -200, runter: false, spielText: 'Spielt mal: Was zählt wirklich?' }; this.seite = { current: null }; this.waechter = []; this.uhren = []; }
 componentDidMount() {
 const el = this.seite.current;
 if (el) this.spiel(el.querySelector('.auswahl'));
@@ -214,6 +218,14 @@ n.style.transformBox = 'fill-box';
 n.style.transformOrigin = '50% 50%';
 n.animate([{ fill: 'rgba(255,255,255,0)', stroke: '#cfb196', transform: 'scale(1)' }, { transform: 'scale(1.22)', offset: 0.55 }, { fill: farbe, stroke: '#3a323d', transform: 'scale(1)' }], { duration: 900, delay: 900 + i * 450, easing: 'ease-in-out', fill: 'backwards' });
 }));
+}
+zeigeBegriff(auf) {
+const b = this.begriff.current, el = this.seite.current;
+if (!auf || !b || !el) { if (this.state.offen) this.setState({ offen: false }); return; }
+const s = el.getBoundingClientRect(), t = b.getBoundingClientRect();
+const breite = Math.min(400, s.width - 40), mitte = t.left - s.left + t.width / 2;
+const x = Math.max(20, Math.min(s.width - 20 - breite, mitte - breite / 2));
+this.setState({ offen: true, breite, links: x - mitte, runter: t.top < b.lastElementChild.offsetHeight });
 }
 spiel(feld) {
 if (!feld) return;
@@ -262,6 +274,19 @@ renderVals() {
 return {
 seite: this.seite,
 spielText: this.state.spielText,
+begriff: this.begriff,
+begriffKlasse: this.state.offen ? 'offen' : 'geschlossen',
+begriffAuf: this.state.offen ? 'true' : 'false',
+begriffBreite: this.state.breite + 'px',
+begriffLinks: this.state.links + 'px',
+begriffUnten: this.state.runter ? 'auto' : '100%',
+begriffOben: this.state.runter ? '100%' : 'auto',
+begriffRein: (e) => { if (e.pointerType === 'mouse') this.zeigeBegriff(true); },
+begriffRaus: (e) => { if (e.pointerType === 'mouse') this.zeigeBegriff(false); },
+begriffZeiger: (e) => { this.zeiger = e.pointerType; },
+begriffKlick: () => { this.zeigeBegriff(this.zeiger === 'mouse' ? true : !this.state.offen); this.zeiger = ''; },
+begriffZu: () => this.zeigeBegriff(false),
+begriffTaste: (e) => { if (e.key === 'Escape') this.zeigeBegriff(false); },
 senden: (e) => { e.preventDefault(); this.setState({ gesendet: true }); },
 knopf: this.state.gesendet ? 'Danke, wir melden uns' : 'Nachricht senden'
 };
