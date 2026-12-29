@@ -23,8 +23,11 @@ button,input,select,textarea{font:inherit}
 :focus-visible{outline:2px solid #3a323d;outline-offset:4px}
 .zieh{stroke-dasharray:100 300;animation:ziehen 1.2s cubic-bezier(.4,0,.3,1) both}
 .wartet .zieh{animation-name:none;stroke-dashoffset:101}
-.kontakt{background:linear-gradient(90deg,#cbbcdf 0 25%,#f3cfaa 25% 50%,#b1d6a8 50% 75%,#cbbcdf 75%) 100% 0/400% 100%;animation:fuellen 13.500s cubic-bezier(.5,0,.2,1) infinite}
-@keyframes fuellen{0%,24%{background-position:100% 0}33.300%,57%{background-position:66.667% 0}66.600%,91%{background-position:33.333% 0}100%{background-position:0 0}}
+.kontakt{position:relative}
+.kontakt,.kontakt:hover{color:#3a323d}
+.kontakt::after{content:"Kontakt";content:"Kontakt"/"";position:absolute;inset:-1px;display:flex;align-items:center;justify-content:center;border-radius:99px;background:#4c4252;color:#fff;clip-path:inset(0 100% 0 0);transition:clip-path .45s cubic-bezier(.5,0,.2,1)}
+.kontakt:focus-visible::after{clip-path:inset(0)}
+@media(hover:hover){.kontakt:hover::after{clip-path:inset(0)}}
 .schwung path{stroke-dasharray:100 300;stroke-dashoffset:101;transition:stroke-dashoffset .8s cubic-bezier(.5,0,.2,1)}
 .person:has(.foto:hover) .schwung path,.name:hover .schwung path,.gezeigt .schwung path{stroke-dashoffset:0}
 .auswahl{cursor:pointer;touch-action:pan-y}
@@ -33,14 +36,14 @@ button,input,select,textarea{font:inherit}
 .karte{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}.karte:hover{transform:translateY(-5px);box-shadow:0 18px 40px -22px rgba(58,50,61,.45)}
 .navlinks a{background:linear-gradient(#a793c4,#a793c4) 0 82%/0 2px no-repeat;transition:background-size .35s}.navlinks a:nth-child(2){background-image:linear-gradient(#86b47c,#86b47c)}.navlinks a:nth-child(3){background-image:linear-gradient(#dfa470,#dfa470)}.navlinks a:hover{background-size:100% 2px}
 @keyframes wogen{50%{transform:scaleY(.8)}}
-.atem{transform-box:fill-box;transform-origin:50% 60%;animation:atmen 7s ease-in-out infinite}
+.atem{transform-box:fill-box;transform-origin:50% 60%;animation:atmen 4s ease-in-out infinite}
 @keyframes ziehen{from{stroke-dashoffset:101}}
-@keyframes atmen{50%{transform:scale(1.022)}}
+@keyframes atmen{50%{transform:scale(1.045)}}
 .knopf{transition:background .2s}.knopf:hover{background:#5f5366!important}
 @media(min-width:960px){.ueber{margin:-56px 0 -72px}}
 @media(max-width:959px){.ueber{margin:0 0 -72px}}
 @media(max-width:820px){.navlinks{display:none!important}}
-@media(prefers-reduced-motion:reduce){.zieh,.atem,.welle path,.kontakt{animation:none}.schwung path,.auswahl g>*{transition:none}.karte,.karte:hover,.navlinks a{transition:none;transform:none}}
+@media(prefers-reduced-motion:reduce){.zieh,.atem,.welle path{animation:none}.kontakt::after,.schwung path,.auswahl g>*{transition:none}.karte,.karte:hover,.navlinks a{transition:none;transform:none}}
 </style>
 </helmet>
 <div style="background: #f3ece4; color: #3a323d; font-family: 'Albert Sans', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; font-size: 18px; line-height: 1.65; overflow: clip" ref="{{ seite }}">
